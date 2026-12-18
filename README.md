@@ -26,7 +26,7 @@ Double-click the dmg file and drag `Spaceman.app` to the `Applications` folder.
 ### Through Homebrew
 
 ```sh
-$ brew install --cask ruittenb/tap/spaceman
+brew install --cask ruittenb/tap/spaceman
 ```
 
 ### Launching Spaceman
